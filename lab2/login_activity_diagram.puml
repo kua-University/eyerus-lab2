@@ -1,0 +1,16 @@
+@startuml
+
+start
+
+:Enter username and password;
+:Validate credentials;
+
+if (Credentials valid?) then (Yes)
+    :Access dashboard;
+else (No)
+    :Show error message;
+endif
+
+stop
+
+@enduml
