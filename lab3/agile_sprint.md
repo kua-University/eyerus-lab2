@@ -351,3 +351,11 @@ Since I completed this mock sprint individually, I evaluated my own planning and
 #### Conclusion
 
 This mock Agile sprint helped me understand how to write user stories, prioritize requirements, break down tasks, estimate time, and organize software development activities. It also helped me understand the importance of continuous review and improvement in Agile methodology.
+
+## GitHub Projects Board Screenshot
+
+The following screenshot shows my Agile Sprint Planning board, including the backlog, sprint tasks, and task progress.
+
+![GitHub Sprint Board](github_sprint_board.png)
+
+
