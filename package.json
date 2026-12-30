@@ -1,0 +1,27 @@
+{
+  "name": "my-first-repo",
+  "version": "1.0.0",
+  "description": "This is my first GitHub repository. I created it to practice what I am learning in my Software Engineering course. It contains different activities related to programming and software development.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kua-University/eyerus-lab2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kua-University/eyerus-lab2/issues"
+  },
+  "homepage": "https://github.com/kua-University/eyerus-lab2#readme",
+  "devDependencies": {
+    "@eslint-react/eslint-plugin": "^5.30.10",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  }
+}
